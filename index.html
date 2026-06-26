@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusRisk AI - Enterprise Risk Command Center</title>
+    <meta name="description" content="Premium B2B SaaS threat detection and mitigation dashboard monitoring systemic macroeconomic, debt, inflation, and brand reputation risks for Fortune 500 enterprises.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- --- STICKY SIDEBAR NAVIGATION --- -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo-icon">N</div>
+                <div class="logo-text">NexusRisk</div>
+                <span class="logo-tag">AI</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li class="nav-item active" data-tab="dashboard">
+                        <a href="#" id="nav-dashboard">
+                            <span class="nav-icon">📊</span>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-tab="matrix">
+                        <a href="#" id="nav-matrix">
+                            <span class="nav-icon">🎯</span>
+                            <span>Threat Matrix</span>
+                        </a>
+                    </li>
+                    <li class="nav-item" data-tab="cases">
+                        <a href="#" id="nav-cases">
+                            <span class="nav-icon">🛡️</span>
+                            <span>Case Studies</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">EX</div>
+                    <div class="user-info">
+                        <span class="user-name">Executive Advisor</span>
+                        <span class="user-role">Risk Operations</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- --- MAIN CONTENT CONTAINER --- -->
+        <main class="main-content">
+            <!-- --- TOP HEADER --- -->
+            <header class="header">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="global-search" class="search-input" placeholder="Search vulnerability, archetype, or solution...">
+                </div>
+                
+                <div class="header-actions">
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-tier="all" id="btn-tier-all">All Tiers</button>
+                        <button class="filter-btn" data-tier="1" id="btn-tier-1">Tier 1: Extreme</button>
+                        <button class="filter-btn" data-tier="2" id="btn-tier-2">Tier 2: High</button>
+                        <button class="filter-btn" data-tier="3" id="btn-tier-3">Tier 3: Moderate</button>
+                    </div>
+                    
+                    <div class="system-status">
+                        <div class="status-dot"></div>
+                        <span>Threat Engine Online</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- --- TOP METRICS STRIP --- -->
+            <section class="metrics-grid" id="metrics-strip">
+                <!-- Card 1: Corporate Debt Stress -->
+                <article class="metric-card" id="metric-debt">
+                    <div class="metric-label">
+                        <span>Corporate Debt Stress</span>
+                        <span class="metric-label-tag crimson">High Risk</span>
+                    </div>
+                    <div class="metric-val-row">
+                        <span class="metric-value" id="metric-debt-val">72.4%</span>
+                        <span class="metric-change up">↑ 4.2%</span>
+                    </div>
+                    <div class="metric-chart" data-chart="debt-chart"></div>
+                </article>
+
+                <!-- Card 2: Consumer Sentiment Index -->
+                <article class="metric-card" id="metric-consumer">
+                    <div class="metric-label">
+                        <span>Consumer Sentiment Index</span>
+                        <span class="metric-label-tag amber">Vulnerable</span>
+                    </div>
+                    <div class="metric-val-row">
+                        <span class="metric-value" id="metric-consumer-val">61.2</span>
+                        <span class="metric-change down">↓ 2.1%</span>
+                    </div>
+                    <div class="metric-chart" data-chart="consumer-chart"></div>
+                </article>
+
+                <!-- Card 3: Platform Vulnerability Score -->
+                <article class="metric-card" id="metric-platform">
+                    <div class="metric-label">
+                        <span>Platform Vulnerability Score</span>
+                        <span class="metric-label-tag crimson">High Risk</span>
+                    </div>
+                    <div class="metric-val-row">
+                        <span class="metric-value" id="metric-platform-val">84.1%</span>
+                        <span class="metric-change up">↑ 8.5%</span>
+                    </div>
+                    <div class="metric-chart" data-chart="platform-chart"></div>
+                </article>
+
+                <!-- Card 4: Brand Trust Volatility Factor -->
+                <article class="metric-card" id="metric-brand">
+                    <div class="metric-label">
+                        <span>Brand Trust Volatility Factor</span>
+                        <span class="metric-label-tag emerald">Stable</span>
+                    </div>
+                    <div class="metric-val-row">
+                        <span class="metric-value" id="metric-brand-val">68.5%</span>
+                        <span class="metric-change up">↑ 1.1%</span>
+                    </div>
+                    <div class="metric-chart" data-chart="brand-chart"></div>
+                </article>
+            </section>
+
+            <!-- --- PRIMARY TRACKERS SECTION --- -->
+            <section class="trackers-section" id="matrix-section">
+                <div class="section-header">
+                    <h2 class="section-title">Systemic Threat Matrix</h2>
+                    <p class="section-subtitle">Real-time risk status and programmatic mitigation strategies for 30 key corporate vulnerabilities.</p>
+                </div>
+                
+                <div class="trackers-grid">
+                    <!-- Left Column: Category 5 - Macroeconomics, Debt & Inflation Tracker -->
+                    <div class="tracker-column">
+                        <div class="column-header">
+                            <h3 class="column-title">
+                                <span class="column-title-dot macro"></span>
+                                <span>Macroeconomics, Debt & Inflation</span>
+                            </h3>
+                            <span class="column-count" id="cat5-count">15 listed</span>
+                        </div>
+                        
+                        <div class="tracker-list-container" id="category-5-list">
+                            <!-- Dynamic Threat Cards Rendered via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Category 6 - Marketing, Trust & Brand Reputation Tracker -->
+                    <div class="tracker-column">
+                        <div class="column-header">
+                            <h3 class="column-title">
+                                <span class="column-title-dot marketing"></span>
+                                <span>Marketing, Trust & Brand Reputation</span>
+                            </h3>
+                            <span class="column-count" id="cat6-count">15 listed</span>
+                        </div>
+                        
+                        <div class="tracker-list-container" id="category-6-list">
+                            <!-- Dynamic Threat Cards Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- --- ACTIVE CASE STUDIES MODULE --- -->
+            <section class="case-studies-section" id="case-studies-section">
+                <div class="section-header">
+                    <h2 class="section-title">Active Case Studies</h2>
+                    <p class="section-subtitle">Vetted executive strategies documenting successful shifts from high-dependency risks to high-ownership structures.</p>
+                </div>
+                
+                <div class="case-studies-grid">
+                    <!-- Case Study 1 -->
+                    <article class="case-card" id="case-study-equinox">
+                        <div class="case-card-header">
+                            <div class="case-title-area">
+                                <span class="case-company">Equinox Retail Group</span>
+                                <span class="case-sector">Consumer Goods & Apparel</span>
+                            </div>
+                            <span class="case-tag">Mitigated</span>
+                        </div>
+                        <p class="case-body">
+                            Faced with third-party cookie sunsetting and a 55% surge in programmatic customer acquisition costs (CAC), Equinox restructured its advertising approach. The enterprise transitioned 40% of its budget out of traditional social ads directly into developing its proprietary first-party mobile rewards network.
+                        </p>
+                        <div class="metric-shift-container">
+                            <div class="shift-title">Mitigation Outcome</div>
+                            <div class="shift-grid">
+                                <div class="shift-item">
+                                    <span class="shift-label">Social Ad Spend</span>
+                                    <span class="shift-val down">↓ 40%</span>
+                                </div>
+                                <div class="shift-item">
+                                    <span class="shift-label">Loyalty Revenue</span>
+                                    <span class="shift-val up">↑ 65%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 2 -->
+                    <article class="case-card" id="case-study-vanguard">
+                        <div class="case-card-header">
+                            <div class="case-title-area">
+                                <span class="case-company">Vanguard Financial</span>
+                                <span class="case-sector">Investment Banking & Credit</span>
+                            </div>
+                            <span class="case-tag">Mitigated</span>
+                        </div>
+                        <p class="case-body">
+                            Vanguard encountered reputational backlash and regulatory penalties due to customer service automation hallucinations. By integrating deterministic guardrails, real-time RAG prompt verifications, and custom credit-scoring pipelines, they eliminated conversational anomalies completely.
+                        </p>
+                        <div class="metric-shift-container">
+                            <div class="shift-title">Mitigation Outcome</div>
+                            <div class="shift-grid">
+                                <div class="shift-item">
+                                    <span class="shift-label">AI Hallucinations</span>
+                                    <span class="shift-val down">0.0%</span>
+                                </div>
+                                <div class="shift-item">
+                                    <span class="shift-label">Support Expenses</span>
+                                    <span class="shift-val down">↓ 45%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Case Study 3 -->
+                    <article class="case-card" id="case-study-brookfield-mit">
+                        <div class="case-card-header">
+                            <div class="case-title-area">
+                                <span class="case-company">Brookfield Real Estate</span>
+                                <span class="case-sector">Real Estate Holdings</span>
+                            </div>
+                            <span class="case-tag">Mitigated</span>
+                        </div>
+                        <p class="case-body">
+                            Stressed by a maturity wall and elevated interest rates, Brookfield carried out a Unit Economic optimization play. They divested 15% of high-leverage commercial office buildings, shifting capital into high-growth, high-turnover logistics properties, successfully reducing debt stress metrics.
+                        </p>
+                        <div class="metric-shift-container">
+                            <div class="shift-title">Mitigation Outcome</div>
+                            <div class="shift-grid">
+                                <div class="shift-item">
+                                    <span class="shift-label">Refinancing Risk</span>
+                                    <span class="shift-val down">↓ 35%</span>
+                                </div>
+                                <div class="shift-item">
+                                    <span class="shift-label">Portfolio Margin</span>
+                                    <span class="shift-val up">↑ 18%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- --- STRATEGIC PLAYBOOK DRAWER OVERLAY --- -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer" id="drawer">
+        <div class="drawer-header">
+            <div class="drawer-header-left">
+                <span class="badge" id="drawer-difficulty-badge">Tier 1: Extreme</span>
+                <h3 id="drawer-title" style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 700; margin-top: 0.5rem; line-height: 1.2;">Sustained High Refinancing Costs</h3>
+                <p id="drawer-victim" style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 600;">Real Estate Investment Trusts / Brookfield</p>
+            </div>
+            <button class="drawer-close-btn" id="drawer-close" aria-label="Close Playbook">✕</button>
+        </div>
+        
+        <div class="drawer-body">
+            <!-- Threat Diagnostic -->
+            <div>
+                <h4 class="drawer-section-title">Threat Vector Diagnostic</h4>
+                <p id="drawer-impact" style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5; background: rgba(255,255,255,0.02); padding: 1rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                    Maturity walls in 2026/2027 forcing refinancing at 3x historic yields, severely compressing equity returns.
+                </p>
+            </div>
+
+            <!-- Metadata Section -->
+            <div class="drawer-meta-section">
+                <div class="drawer-meta-item">
+                    <span class="drawer-meta-label">System Category</span>
+                    <span class="drawer-meta-val" id="drawer-category-val">Category 5 - Macroeconomics</span>
+                </div>
+                <div class="drawer-meta-item">
+                    <span class="drawer-meta-label">Mitigation Framework</span>
+                    <span class="drawer-meta-val" id="drawer-framework-val">Unit Economic Optimization Roadmap</span>
+                </div>
+            </div>
+
+            <!-- Mitigation Steps -->
+            <div>
+                <h4 class="drawer-section-title" id="drawer-solution-title">Strategic Playbook</h4>
+                <ul class="playbook-roadmap" id="drawer-steps-list">
+                    <!-- Steps populated dynamically via JavaScript -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
